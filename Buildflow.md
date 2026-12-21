@@ -208,7 +208,7 @@ Establish the smallest project that can be built, recovered and reviewed by more
 |---|---|---|---|---|---|---|---|---|
 | 1.1 | PROD | brief | - | Write the one-page game contract in Docs/Brief.md | Confirmed choices, open decisions, first duel and exclusions trace to the request | REVIEW | astra-design-261219 | BRIEF-01. One-page game contract covers the fixed two-player direction, proposed setup and combat, first duel, larger trial, exclusions and open decisions. |
 | 1.2 | PROD | repo | - | Establish local source control and worktree rules | Review existing files first. Record canonical path, module owners, cache exclusions, binary storage and a local restore drill | READY | - | - |
-| 1.3 | ART | rights | - | Create the asset register and rights checklist | A sample original asset records source, tool, inputs, terms, owner, cost, permission and destination | READY | - | - |
+| 1.3 | ART | rights | - | Create the asset register and rights checklist | A sample original asset records source, tool, inputs, terms, owner, cost, permission and destination | ACTIVE | astra-ref-261221 | - |
 | 1.4 | PERF | perf | - | Inventory the reference machine and test partners | Actual editor paths, target resolution, hardware, power settings and missing second client are recorded | READY | - | - |
 | 1.5 | DESIGN | plan | 1.1 | Specify acceptance scenarios and terminology | One order, one squad, one model, a casualty and a victory have unambiguous examples | READY | - | - |
 | 1.6 | PROD | config | 1.2, 1.4, 1.23 | Verify and pin the Unreal engine patch, build toolchain and network targets | Isolated client and dedicated server compile and connect. Record engine distribution, compiler, SDK, plugins, target files and build steps | READY | - | - |
@@ -496,3 +496,4 @@ Finish with a recoverable product and a documented decision. External publishing
 - 2026-12-21T00:55:47Z astra-basin-261221 note 1.24 ACTIVE → ACTIVE — BASIN-124. Three native levels and six static character or vehicle imports in place. Owner added travel times, a 30 to 45 minute match goal, charges and defensive reaction fire. Checking the isolated pacing drill and camera views.
 - 2026-12-21T01:08:49Z astra-basin-261221 submit 1.24 ACTIVE → REVIEW — BASIN-124. Three Unreal levels, six static model studies and a timing calculator ready. Verified scale, budget and isolated charge and reaction tests. Full matches, rigging and performance remain open.
 - 2026-12-21T01:11:11Z rook-124 approve 1.24 REVIEW → DONE — BASIN-124. Verified three Unreal loads, map dimensions, cap boundaries, six mesh transfers and 37 preserved source files. Timing drill only. Balance, rigging, full battle and performance remain open.
+- 2026-12-21T02:59:25Z astra-ref-261221 claim 1.3 READY → ACTIVE
