@@ -1,0 +1,13 @@
+# Production coordination
+
+The owner maintains one [Master Build Tracker](https://github.com/deanclifford1985-del/battlefield-buildflow/blob/main/Buildflow.md) for the game team. Read the current **Buildflow.md** product contract, current phase, dependencies, decision register and activity log before doing production work. The owner's current instructions take precedence.
+
+1. Read status and eligible tasks with `python Tools/github_board.py --repo deanclifford1985-del/battlefield-buildflow status` and `python Tools/github_board.py --repo deanclifford1985-del/battlefield-buildflow ready`, or read the published master through the GitHub connector.
+2. Use a unique operator handle and reserve one eligible task on main. Check for duplicate work, scope clashes and existing evidence. Re-read the accepted claim before editing. A local edit or unmerged PR is not a claim. A coordinator with write access can claim on behalf of someone without it. Until publication the main local project copy is the sole authority and uses `python Tools/buildflow.py` with the same commands.
+3. Use only the claimed scope and keep Unity assets paired with metadata. Keep game code, scenes, art, footage, credentials, detailed reviews and personal information in the private workspace. Only sanitized tracking data belongs in the public repository. No external posting, generation spend or launch follows from a task row alone.
+4. Use `note` for progress, `block` for a documented blocker and `submit` for testable work with a safe evidence ID. Ask a different operator to verify and `approve` or `return` the task. No self-approval. On a conflicting write or uncertain outcome stop and reread main before any further action.
+5. Preserve stable IDs, nine-column phase tables and the append-only log at the end. For schema or tooling changes run `python -B Tools/buildflow.py check` and `python -B -m unittest discover -s Tools -p "test_*.py"` on a working copy. Never simulate completion on the live board.
+
+6. Before proposing paid work, read `Private/Production-Operations.md` and the current private spending log in the game workspace. These files stay out of the public package. If unavailable, defer spending to the owner. Proactively apply the rental thresholds to heavy renders, bakes, repeated batches and GPU memory failures. Present the local alternative, current rate, elapsed time, reserved cost and stop plan. Obtain specific owner approval before any paid run or project upload. One operator is responsible through verified shutdown and cost reconciliation.
+
+This file coordinates work. It grants no credentials, permissions, ownership or automatic access to other systems.
