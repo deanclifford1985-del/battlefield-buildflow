@@ -206,7 +206,7 @@ Establish the smallest project that can be built, recovered and reviewed by more
 
 | ID | Role | Scope | Depends | Task | Done when | State | Claim | Evidence |
 |---|---|---|---|---|---|---|---|---|
-| 1.1 | PROD | brief | - | Write the one-page game contract in Docs/Brief.md | Confirmed choices, open decisions, first duel and exclusions trace to the request | ACTIVE | astra-design-261219 | BRIEF-01. Reconcile placement with preassigned reserves and refresh D03 and D04 references. Distinguish proposed match duration from tested results. |
+| 1.1 | PROD | brief | - | Write the one-page game contract in Docs/Brief.md | Confirmed choices, open decisions, first duel and exclusions trace to the request | REVIEW | astra-design-261219 | BRIEF-02. Aligned the first duel, medium field, engine, deployed reserves and command behavior with the current direction. Pacing is a test target. |
 | 1.2 | PROD | repo | - | Establish local source control and worktree rules | Review existing files first. Record canonical path, module owners, cache exclusions, binary storage and a local restore drill | ACTIVE | kestrel-repo-261226 | - |
 | 1.3 | ART | rights | - | Create the asset register and rights checklist | A sample original asset records source, tool, inputs, terms, owner, cost, permission and destination | DONE | astra-ref-261221 | ART-103. Verified the original sample record, checklist, nine file hashes and separation of private references. Release rights remain pending. |
 | 1.4 | PERF | perf | - | Inventory the reference machine and test partners | Actual editor paths, target resolution, hardware, power settings and missing second client are recorded | ACTIVE | cedar-perf-261226 | - |
@@ -605,3 +605,4 @@ Finish with a recoverable product and a documented decision. External publishing
 - 2026-12-26T06:00:33Z astra-night-261226 claim 1.41 READY → ACTIVE
 - 2026-12-26T06:00:33Z rook-target-261226 claim 1.42 READY → ACTIVE
 - 2026-12-26T06:01:15Z rook-night-261226 return 1.1 REVIEW → ACTIVE — BRIEF-01. Reconcile placement with preassigned reserves and refresh D03 and D04 references. Distinguish proposed match duration from tested results.
+- 2026-12-26T06:03:37Z astra-design-261219 submit 1.1 ACTIVE → REVIEW — BRIEF-02. Aligned the first duel, medium field, engine, deployed reserves and command behavior with the current direction. Pacing is a test target.
