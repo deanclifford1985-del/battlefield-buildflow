@@ -207,7 +207,7 @@ Establish the smallest project that can be built, recovered and reviewed by more
 | ID | Role | Scope | Depends | Task | Done when | State | Claim | Evidence |
 |---|---|---|---|---|---|---|---|---|
 | 1.1 | PROD | brief | - | Write the one-page game contract in Docs/Brief.md | Confirmed choices, open decisions, first duel and exclusions trace to the request | REVIEW | astra-design-261219 | BRIEF-01. One-page game contract covers the fixed two-player direction, proposed setup and combat, first duel, larger trial, exclusions and open decisions. |
-| 1.2 | PROD | repo | - | Establish local source control and worktree rules | Review existing files first. Record canonical path, module owners, cache exclusions, binary storage and a local restore drill | READY | - | - |
+| 1.2 | PROD | repo | - | Establish local source control and worktree rules | Review existing files first. Record canonical path, module owners, cache exclusions, binary storage and a local restore drill | ACTIVE | kestrel-repo-261226 | - |
 | 1.3 | ART | rights | - | Create the asset register and rights checklist | A sample original asset records source, tool, inputs, terms, owner, cost, permission and destination | DONE | astra-ref-261221 | ART-103. Verified the original sample record, checklist, nine file hashes and separation of private references. Release rights remain pending. |
 | 1.4 | PERF | perf | - | Inventory the reference machine and test partners | Actual editor paths, target resolution, hardware, power settings and missing second client are recorded | READY | - | - |
 | 1.5 | DESIGN | plan | 1.1 | Specify acceptance scenarios and terminology | One order, one squad, one model, a casualty and a victory have unambiguous examples | READY | - | - |
@@ -595,3 +595,4 @@ Finish with a recoverable product and a documented decision. External publishing
 - 2026-12-22T02:57:11Z rook-rankqa-261222 approve 1.39 REVIEW → DONE — RANKS-139. Verified centering and spacing for one through ten survivors, shared motion and firing positions, and close contact captures. Instant regrouping and weapon clipping limits documented.
 - 2026-12-22T03:01:34Z astra-close-261222 submit 1.40 ACTIVE → REVIEW — CLOSE-140. Verified tighter charge arrival, shrinking ranks, direct targeting and follow-up in gameplay and close camera views.
 - 2026-12-22T03:04:06Z rook-closeqa-261222 approve 1.40 REVIEW → DONE — CLOSE-140. Verified active module and source hashes, 29 order checks and gameplay regression. Reviewed tactical and close camera captures for approach distance, damage, reduced footprint, target selection and queued follow-up.
+- 2026-12-26T05:58:49Z kestrel-repo-261226 claim 1.2 READY → ACTIVE
